@@ -1,0 +1,14 @@
+{
+  "train_rows": 433217,
+  "val_rows": 8840,
+  "short_oversample_factor": 3,
+  "short_word_max": 12,
+  "train_short_pct": 78.62,
+  "train_source_len_mean": 10.05,
+  "by_source": {
+    "nllb-filtered": 263315,
+    "bpcc-seed-latest": 161469,
+    "nllb-seed": 8087,
+    "daily": 346
+  }
+}

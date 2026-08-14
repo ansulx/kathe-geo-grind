@@ -1,0 +1,22 @@
+{
+  "run_id": "R022_nllb13_ultrashort",
+  "adapter": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\models\\nllb13_lora_ultrashort\\final",
+  "device": "cuda",
+  "IN22-Conv": {
+    "bleu": 3.1714584446540415,
+    "chrf": 22.981344730053696,
+    "chrfpp": 22.981344730053696,
+    "geo_mean": 8.537234904442682,
+    "geo": 8.537234904442682,
+    "bleu_none": 3.0198254372433158
+  },
+  "IN22-Gen": {
+    "bleu": 4.6616897930266905,
+    "chrf": 25.997519714838358,
+    "chrfpp": 25.997519714838358,
+    "geo_mean": 11.008740722656345,
+    "geo": 11.008740722656345,
+    "bleu_none": 3.8210501527063276
+  },
+  "submission": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\submissions\\submission_R022_nllb13_ultrashort.csv"
+}

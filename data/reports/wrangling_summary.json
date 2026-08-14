@@ -1,0 +1,94 @@
+{
+  "raw_rows_by_source": {
+    "nllb-filtered": 124917,
+    "bpcc-seed-latest": 98929,
+    "daily": 15512,
+    "nllb-seed": 6193
+  },
+  "quality_filter": {
+    "input_rows": 245551,
+    "removed_empty": 0,
+    "removed_identical_en_ks": 3,
+    "removed_bad_lang_tags": 0,
+    "removed_bad_ks_script": 999,
+    "removed_extreme_length": 0,
+    "after_quality_filter": 244549
+  },
+  "deduplication": {
+    "exact_pair_duplicate_rows": 46013,
+    "english_sentences_with_multiple_translations": 8629,
+    "removed_lower_priority_same_en": 9297,
+    "after_dedup": 210357
+  },
+  "leakage_removal": {
+    "overlap_with_IN22-Gen": 6,
+    "overlap_with_IN22-Conv": 0,
+    "removed_total_leak_rows": 6,
+    "after_leak_removal": 210351
+  },
+  "subset_overlap_en_keys": {
+    "bpcc-seed-latest_vs_daily_en_overlap": 14253,
+    "bpcc-seed-latest_share_of_bpcc-seed-latest_also_in_daily": 0.1503,
+    "bpcc-seed-latest_vs_nllb-seed_en_overlap": 0,
+    "bpcc-seed-latest_share_of_bpcc-seed-latest_also_in_nllb-seed": 0.0,
+    "bpcc-seed-latest_vs_nllb-filtered_en_overlap": 1,
+    "bpcc-seed-latest_share_of_bpcc-seed-latest_also_in_nllb-filtered": 0.0,
+    "daily_vs_nllb-seed_en_overlap": 0,
+    "daily_share_of_daily_also_in_nllb-seed": 0.0,
+    "daily_vs_nllb-filtered_en_overlap": 0,
+    "daily_share_of_daily_also_in_nllb-filtered": 0.0,
+    "nllb-filtered_vs_nllb-seed_en_overlap": 3462,
+    "nllb-filtered_share_of_nllb-filtered_also_in_nllb-seed": 0.0305
+  },
+  "final_rows_by_source": {
+    "nllb-filtered": 110062,
+    "bpcc-seed-latest": 93852,
+    "nllb-seed": 6188,
+    "daily": 249
+  },
+  "final_length_stats": {
+    "en_word_len": {
+      "count": 210351.0,
+      "mean": 13.079486192126494,
+      "std": 8.355896588676428,
+      "min": 1.0,
+      "25%": 6.0,
+      "50%": 12.0,
+      "75%": 18.0,
+      "max": 96.0
+    },
+    "ks_word_len": {
+      "count": 210351.0,
+      "mean": 14.518419213600126,
+      "std": 9.450452625986783,
+      "min": 1.0,
+      "25%": 7.0,
+      "50%": 13.0,
+      "75%": 20.0,
+      "max": 104.0
+    },
+    "en_char_len": {
+      "count": 210351.0,
+      "mean": 79.15756521243065,
+      "std": 53.51693021046597,
+      "min": 7.0,
+      "25%": 38.0,
+      "50%": 68.0,
+      "75%": 107.0,
+      "max": 568.0
+    },
+    "ks_char_len": {
+      "count": 210351.0,
+      "mean": 78.78266801679098,
+      "std": 52.88659364398834,
+      "min": 5.0,
+      "25%": 37.0,
+      "50%": 68.0,
+      "75%": 108.0,
+      "max": 659.0
+    }
+  },
+  "train_rows": 206146,
+  "val_rows": 4205,
+  "final_unique_english": 210351
+}

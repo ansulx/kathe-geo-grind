@@ -1,0 +1,25 @@
+{
+  "run_id": "R000",
+  "model": "ai4bharat/indictrans2-en-indic-1B",
+  "timestamp": "2026-08-10T06:01:22.417339Z",
+  "generation": {
+    "max_length": 96,
+    "num_beams": 4,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 3,
+    "batch_size": 16
+  },
+  "benchmarks": {
+    "IN22-Gen": {
+      "bleu": 6.065438113972082,
+      "chrfpp": 30.759311504204685,
+      "geo_mean": 13.65901535093738
+    },
+    "IN22-Conv": {
+      "bleu": 2.9257497298461015,
+      "chrfpp": 25.081020038135517,
+      "geo_mean": 8.566258669970201
+    }
+  },
+  "kaggle_submission": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\submissions\\submission_R000.csv"
+}

@@ -1,0 +1,20 @@
+# A4000 16GB — LoRA stage 1 (full merged train)
+model: ai4bharat/indictrans2-en-indic-1B
+method: LoRA
+lora_r: 16
+lora_alpha: 32
+learning_rate: 2.0e-4
+batch_size: 8
+gradient_accumulation: 4
+effective_batch: 32
+epochs: 3
+max_source_length: 128
+max_target_length: 96
+fp16: true
+gradient_checkpointing: true
+short_oversample: 3
+short_word_max: 12
+data: data/processed/hf/en_ks
+early_stop: eval_loss
+
+# Stage 2: same config, data from train_gold_only via run_preprocess

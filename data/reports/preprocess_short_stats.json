@@ -1,0 +1,16 @@
+{
+  "short_word_max": 8,
+  "oversample": 5,
+  "unique_base_rows": 69231,
+  "gold_short": 2665,
+  "full_extra_short": 66566,
+  "train_rows": 339232,
+  "val_rows": 6923,
+  "train_source_len_mean": 5.01,
+  "by_source": {
+    "nllb-filtered": 324789,
+    "bpcc-seed-latest": 12960,
+    "nllb-seed": 1369,
+    "daily": 114
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": "R003",
+  "model": "ai4bharat/indictrans2-en-indic-1B",
+  "adapter": "models/lora_stage2/final",
+  "timestamp": "2026-08-11T04:37:17.241104Z",
+  "generation": {
+    "max_length": 64,
+    "num_beams": 6,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 3,
+    "batch_size": 16
+  },
+  "benchmarks": {
+    "IN22-Gen": {
+      "bleu": 6.496336472774798,
+      "chrfpp": 31.08440284001828,
+      "geo_mean": 14.210374375928147
+    },
+    "IN22-Conv": {
+      "bleu": 3.1175395664117307,
+      "chrfpp": 25.9828639359657,
+      "geo_mean": 9.000144797116628
+    }
+  },
+  "kaggle_submission": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\submissions\\submission_R003.csv"
+}

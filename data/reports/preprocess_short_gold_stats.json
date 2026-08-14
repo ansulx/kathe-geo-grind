@@ -1,0 +1,13 @@
+{
+  "preset": "short_gold",
+  "short_word_max": 10,
+  "oversample": 12,
+  "unique_base": 14618,
+  "train_rows": 171908,
+  "val_rows": 3508,
+  "train_source_len_mean": 9.24,
+  "by_source": {
+    "bpcc-seed-latest": 171438,
+    "daily": 470
+  }
+}

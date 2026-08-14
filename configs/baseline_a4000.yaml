@@ -1,0 +1,11 @@
+# A4000 16GB — zero-shot baseline
+model: ai4bharat/indictrans2-en-indic-1B
+run_id: R000
+max_length: 96
+num_beams: 4
+batch_size: 16
+length_penalty: 1.0
+no_repeat_ngram_size: 3
+
+# Primary eval benchmark
+eval_primary: IN22-Conv

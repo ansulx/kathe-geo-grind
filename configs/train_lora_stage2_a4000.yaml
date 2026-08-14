@@ -1,0 +1,27 @@
+# A4000 16GB — LoRA stage 2 (human gold only, after stage 1 checkpoint)
+model: ai4bharat/indictrans2-en-indic-1B
+base_adapter: models/lora_stage1/final   # load R001 weights before stage-2 train
+method: LoRA
+lora_r: 16
+lora_alpha: 32
+learning_rate: 1.0e-4                    # lower LR — refinement on gold
+batch_size: 12                           # more VRAM headroom vs stage 1
+gradient_accumulation: 3                 # effective batch 36
+effective_batch: 36
+epochs: 2
+max_source_length: 128
+max_target_length: 96
+fp16: true
+gradient_checkpointing: true
+short_oversample: 3
+short_word_max: 12
+data: data/processed/hf/en_ks_gold
+output: models/lora_stage2
+early_stop: eval_loss
+
+# Prep command (run after R001 epoch 1 or when stage 1 finishes):
+#   python scripts/run_preprocess_gold.py
+#
+# Train command:
+#   python scripts/run_train.py --run-id R002 --data data/processed/hf/en_ks_gold \
+#     --output models/lora_stage2 --epochs 2 --batch-size 12 --grad-accum 3 --lr 1e-4

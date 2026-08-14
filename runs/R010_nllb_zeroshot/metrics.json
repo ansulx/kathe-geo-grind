@@ -1,0 +1,22 @@
+{
+  "run_id": "R010_nllb_zeroshot",
+  "adapter": "None",
+  "device": "cuda",
+  "IN22-Conv": {
+    "bleu": 1.2335355763944351,
+    "chrf": 19.129590882395252,
+    "chrfpp": 19.129590882395252,
+    "geo_mean": 4.857677522778262,
+    "geo": 4.857677522778262,
+    "bleu_none": 1.0358614974227922
+  },
+  "IN22-Gen": {
+    "bleu": 4.331947320810707,
+    "chrf": 25.532467837916595,
+    "chrfpp": 25.532467837916595,
+    "geo_mean": 10.516905706725165,
+    "geo": 10.516905706725165,
+    "bleu_none": 3.4271478499388692
+  },
+  "submission": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\submissions\\submission_R010_nllb_zeroshot.csv"
+}

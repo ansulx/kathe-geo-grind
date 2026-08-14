@@ -1,0 +1,16 @@
+# A4000 — LoRA stage 3: short-phrase gold refinement (after R002)
+model: ai4bharat/indictrans2-en-indic-1B
+base_adapter: models/lora_stage2/final
+method: LoRA
+learning_rate: 5.0e-5
+batch_size: 12
+gradient_accumulation: 3
+epochs: 2
+max_source_length: 64
+max_target_length: 64
+data: data/processed/hf/en_ks_short_gold
+output: models/lora_stage3_short
+inference:
+  num_beams: 6
+  max_length: 64
+  length_penalty: 1.0

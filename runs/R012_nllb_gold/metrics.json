@@ -1,0 +1,22 @@
+{
+  "run_id": "R012_nllb_gold",
+  "adapter": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\models\\nllb_lora_gold\\final",
+  "device": "cuda",
+  "IN22-Conv": {
+    "bleu": 4.235484124633215,
+    "chrf": 29.350800604334076,
+    "chrfpp": 29.350800604334076,
+    "geo_mean": 11.149656945616396,
+    "geo": 11.149656945616396,
+    "bleu_none": 3.985616732860055
+  },
+  "IN22-Gen": {
+    "bleu": 7.3403332747646,
+    "chrf": 31.916644881379312,
+    "chrfpp": 31.916644881379312,
+    "geo_mean": 15.306169032178946,
+    "geo": 15.306169032178946,
+    "bleu_none": 6.178371993618355
+  },
+  "submission": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\submissions\\submission_R012_nllb_gold.csv"
+}

@@ -1,0 +1,17 @@
+{
+  "preset": "train_gold_only.parquet",
+  "raw_rows": 94101,
+  "short_rows_raw": 35508,
+  "train_rows": 161815,
+  "val_rows": 3302,
+  "short_oversample_factor": 3,
+  "short_word_max": 12,
+  "train_short_pct": 64.52,
+  "train_source_len_mean": 13.39,
+  "by_source": {
+    "bpcc-seed-latest": 161469,
+    "daily": 346
+  },
+  "preset_key": "gold",
+  "output_dir": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\data\\processed\\hf\\en_ks_gold"
+}

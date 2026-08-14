@@ -1,0 +1,157 @@
+{
+  "in22_benchmark": {
+    "datasets": {
+      "IN22-Gen": {
+        "rows": 1024,
+        "en_word_len": {
+          "count": 1024.0,
+          "mean": 24.7529296875,
+          "std": 12.541251237850517,
+          "min": 4.0,
+          "25%": 17.0,
+          "50%": 22.0,
+          "75%": 29.0,
+          "max": 79.0
+        },
+        "ks_word_len": {
+          "count": 1024.0,
+          "mean": 27.8125,
+          "std": 14.471531361308967,
+          "min": 3.0,
+          "25%": 18.0,
+          "50%": 25.0,
+          "75%": 34.0,
+          "max": 102.0
+        },
+        "ks_empty": 0,
+        "domains": {
+          "culture": 80,
+          "economy": 80,
+          "education": 80,
+          "entertainment": 80,
+          "geography": 80,
+          "governments": 80,
+          "health": 80,
+          "industry": 80,
+          "legal": 80,
+          "religion": 80,
+          "sports": 80,
+          "tourism": 80,
+          "news": 64
+        },
+        "sources": {
+          "web": 512,
+          "wiki": 512
+        },
+        "buckets": {
+          "18 - 25": 373,
+          "26 - 45": 280,
+          "11 - 17": 225,
+          "46 - 60": 63,
+          "6 - 10": 54,
+          "61 - 80": 29
+        }
+      },
+      "IN22-Conv": {
+        "rows": 1503,
+        "en_word_len": {
+          "count": 1503.0,
+          "mean": 9.879574184963406,
+          "std": 5.242025388919962,
+          "min": 1.0,
+          "25%": 6.0,
+          "50%": 9.0,
+          "75%": 13.0,
+          "max": 37.0
+        },
+        "ks_word_len": {
+          "count": 1503.0,
+          "mean": 10.24484364604125,
+          "std": 5.472719994663034,
+          "min": 1.0,
+          "25%": 6.0,
+          "50%": 9.0,
+          "75%": 13.0,
+          "max": 36.0
+        },
+        "ks_empty": 0,
+        "domains": {
+          "hobbies": 120,
+          "daily_dialogue": 117,
+          "government": 116,
+          "geography": 114,
+          "sports": 100,
+          "entertainment": 97,
+          "history": 97,
+          "legal": 96,
+          "arts": 95,
+          "college_life": 94,
+          "tourism": 91,
+          "school_life": 87,
+          "insurance": 82,
+          "culture": 73,
+          "healthcare": 67
+        },
+        "topics": {
+          "Asking about hobbies": 120,
+          "Geography of India": 114,
+          "Sports in India": 100,
+          "Historical Architectures": 97,
+          "Legal Afffidavit/documents": 96,
+          "Discussing Art": 95,
+          "Hill stations": 91,
+          "Plannings": 86,
+          "Inquiring about the Insurance": 82,
+          "Festivities": 73,
+          "Elections": 73,
+          "Music": 65,
+          "Academia (Generic)": 62,
+          "E-Banking": 57,
+          "Government schemes": 43
+        },
+        "scenarios": {
+          "School": 114,
+          "Local food suggestions": 91,
+          "long/short drives": 86,
+          "Inquiring about different types of Taxes ( Sales tax, GST, SGST)": 82,
+          "Historical importance": 73,
+          "University Campus": 45,
+          "Schemes for senior citizens": 43,
+          "Tourist places to visit": 39,
+          "Housing/Colony": 38,
+          "Challenges/Issues in Sports sector": 37
+        }
+      }
+    }
+  },
+  "train_in22_coverage": {
+    "IN22-Gen": {
+      "benchmark_sentences": 1024,
+      "exact_en_overlap_with_train": 0,
+      "overlap_pct": 0.0
+    },
+    "IN22-Conv": {
+      "benchmark_sentences": 1503,
+      "exact_en_overlap_with_train": 0,
+      "overlap_pct": 0.0
+    }
+  },
+  "conversational_proxy": {
+    "overall_conversational_proxy_pct": 5.99,
+    "by_source_subset": {
+      "bpcc-seed-latest": 0.0787,
+      "daily": 0.1325,
+      "nllb-filtered": 0.0421,
+      "nllb-seed": 0.0876
+    }
+  },
+  "recommendations": [
+    "Removed 6 training rows that exactly matched IN22 English \u2014 mandatory to avoid inflated local scores.",
+    "Train on merged deduped set with source priority: seed-latest > daily > nllb-seed > nllb-filtered.",
+    "Use IN22-Gen for primary local model selection (general/wiki/web); IN22-Conv for conversational robustness.",
+    "Optimize sqrt(BLEU * chrF++), not BLEU alone \u2014 Kashmiri morphology needs chrF++.",
+    "IN22-Conv (1503 sents) is larger than IN22-Gen (1024) for conversational stress-test \u2014 overweight `daily` subset and conv eval during tuning.",
+    "Zero exact IN22 overlap in cleaned train \u2014 local IN22 scores are honest proxies; still not identical to hidden Kaggle test.",
+    "Kaggle test (englishdev.csv) is held-out from BPCC \u2014 expect domain shift; prioritize human-gold subsets for generalization."
+  ]
+}

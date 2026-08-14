@@ -1,0 +1,84 @@
+{
+  "file": "englishdev.csv",
+  "rows": 1730,
+  "columns": [
+    "ID",
+    "sentence",
+    "Usage"
+  ],
+  "id_range": [
+    1,
+    1730
+  ],
+  "ids_unique": 1730,
+  "ids_sequential_from_1": true,
+  "duplicate_ids": 0,
+  "duplicate_sentences": 19,
+  "en_word_len": {
+    "count": 1730.0,
+    "mean": 7.278034682080925,
+    "std": 2.1635373266894757,
+    "min": 2.0,
+    "25%": 6.0,
+    "50%": 7.0,
+    "75%": 9.0,
+    "max": 17.0
+  },
+  "en_char_len": {
+    "count": 1730.0,
+    "mean": 38.97630057803468,
+    "std": 12.401189058544354,
+    "min": 13.0,
+    "25%": 30.0,
+    "50%": 38.0,
+    "75%": 46.0,
+    "max": 97.0
+  },
+  "conversational_proxy_pct": 6.71,
+  "overlap_with_train_exact_en": 0,
+  "overlap_with_train_pct": 0.0,
+  "overlap_with_in22": {
+    "IN22-Gen": 0,
+    "IN22-Conv": 0
+  },
+  "sample_short": [
+    {
+      "id": 247,
+      "en": "I'm thrilled.",
+      "word_len": 2
+    },
+    {
+      "id": 98,
+      "en": "Wipe the floor.",
+      "word_len": 3
+    },
+    {
+      "id": 228,
+      "en": "Please transfer money.",
+      "word_len": 3
+    }
+  ],
+  "sample_long": [
+    {
+      "id": 488,
+      "en": "Some of her finger nerves were badly damaged when she crushed her hands in the car door.",
+      "word_len": 17
+    },
+    {
+      "id": 294,
+      "en": "The old machine pulled hard when it was operated after a time gap of one month.",
+      "word_len": 16
+    },
+    {
+      "id": 499,
+      "en": "The class was so boring that all the students were physically there but mentally somewhere else.",
+      "word_len": 16
+    }
+  ],
+  "length_comparison": {
+    "test_mean_words": 7.28,
+    "train_mean_words": 13.08,
+    "in22_gen_mean": 24.8,
+    "in22_conv_mean": 9.9
+  }
+}

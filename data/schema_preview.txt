@@ -1,0 +1,29 @@
+=== bpcc\bpcc_seed_latest_kas_Arab.parquet ===
+shape: (98929, 4)
+cols: ['tgt', 'src', 'src_lang', 'tgt_lang']
+dtypes: {'tgt': <StringDtype(na_value=nan)>, 'src': <StringDtype(na_value=nan)>, 'src_lang': <StringDtype(na_value=nan)>, 'tgt_lang': <StringDtype(na_value=nan)>}
+
+=== bpcc\daily_kas_Arab.parquet ===
+shape: (15512, 4)
+cols: ['src_lang', 'tgt_lang', 'src', 'tgt']
+dtypes: {'src_lang': <StringDtype(na_value=nan)>, 'tgt_lang': <StringDtype(na_value=nan)>, 'src': <StringDtype(na_value=nan)>, 'tgt': <StringDtype(na_value=nan)>}
+
+=== bpcc\nllb_filtered_kas_Arab.parquet ===
+shape: (124917, 4)
+cols: ['src_lang', 'tgt_lang', 'src', 'tgt']
+dtypes: {'src_lang': <StringDtype(na_value=nan)>, 'tgt_lang': <StringDtype(na_value=nan)>, 'src': <StringDtype(na_value=nan)>, 'tgt': <StringDtype(na_value=nan)>}
+
+=== bpcc\nllb_seed_kas_Arab.parquet ===
+shape: (6193, 4)
+cols: ['src_lang', 'tgt_lang', 'src', 'tgt']
+dtypes: {'src_lang': <StringDtype(na_value=nan)>, 'tgt_lang': <StringDtype(na_value=nan)>, 'src': <StringDtype(na_value=nan)>, 'tgt': <StringDtype(na_value=nan)>}
+
+=== eval\IN22-Conv\test.parquet ===
+shape: (1503, 31)
+cols: ['doc_id', 'sent_id', 'topic', 'domain', 'prompt', 'scenario', 'speaker', 'turn', 'asm_Beng', 'ben_Beng', 'brx_Deva', 'doi_Deva', 'eng_Latn', 'gom_Deva', 'guj_Gujr', 'hin_Deva', 'kan_Knda', 'kas_Arab', 'mai_Deva', 'mal_Mlym', 'mar_Deva', 'mni_Mtei', 'npi_Deva', 'ory_Orya', 'pan_Guru', 'san_Deva', 'sat_Olck', 'snd_Deva', 'tam_Taml', 'tel_Telu', 'urd_Arab']
+dtypes: {'doc_id': dtype('int64'), 'sent_id': dtype('int64'), 'topic': <StringDtype(na_value=nan)>, 'domain': <StringDtype(na_value=nan)>, 'prompt': <StringDtype(na_value=nan)>, 'scenario': <StringDtype(na_value=nan)>, 'speaker': dtype('int64'), 'turn': dtype('int64'), 'asm_Beng': <StringDtype(na_value=nan)>, 'ben_Beng': <StringDtype(na_value=nan)>, 'brx_Deva': <StringDtype(na_value=nan)>, 'doi_Deva': <StringDtype(na_value=nan)>, 'eng_Latn': <StringDtype(na_value=nan)>, 'gom_Deva': <StringDtype(na_value=nan)>, 'guj_Gujr': <StringDtype(na_value=nan)>, 'hin_Deva': <StringDtype(na_value=nan)>, 'kan_Knda': <StringDtype(na_value=nan)>, 'kas_Arab': <StringDtype(na_value=nan)>, 'mai_Deva': <StringDtype(na_value=nan)>, 'mal_Mlym': <StringDtype(na_value=nan)>, 'mar_Deva': <StringDtype(na_value=nan)>, 'mni_Mtei': <StringDtype(na_value=nan)>, 'npi_Deva': <StringDtype(na_value=nan)>, 'ory_Orya': <StringDtype(na_value=nan)>, 'pan_Guru': <StringDtype(na_value=nan)>, 'san_Deva': <StringDtype(na_value=nan)>, 'sat_Olck': <StringDtype(na_value=nan)>, 'snd_Deva': <StringDtype(na_value=nan)>, 'tam_Taml': <StringDtype(na_value=nan)>, 'tel_Telu': <StringDtype(na_value=nan)>, 'urd_Arab': <StringDtype(na_value=nan)>}
+
+=== eval\IN22-Gen\test.parquet ===
+shape: (1024, 29)
+cols: ['context', 'source', 'url', 'domain', 'num_words', 'bucket', 'asm_Beng', 'ben_Beng', 'brx_Deva', 'doi_Deva', 'eng_Latn', 'gom_Deva', 'guj_Gujr', 'hin_Deva', 'kan_Knda', 'kas_Arab', 'mai_Deva', 'mal_Mlym', 'mar_Deva', 'mni_Mtei', 'npi_Deva', 'ory_Orya', 'pan_Guru', 'san_Deva', 'sat_Olck', 'snd_Deva', 'tam_Taml', 'tel_Telu', 'urd_Arab']
+dtypes: {'context': <StringDtype(na_value=nan)>, 'source': <StringDtype(na_value=nan)>, 'url': <StringDtype(na_value=nan)>, 'domain': <StringDtype(na_value=nan)>, 'num_words': dtype('int64'), 'bucket': <StringDtype(na_value=nan)>, 'asm_Beng': <StringDtype(na_value=nan)>, 'ben_Beng': <StringDtype(na_value=nan)>, 'brx_Deva': <StringDtype(na_value=nan)>, 'doi_Deva': <StringDtype(na_value=nan)>, 'eng_Latn': <StringDtype(na_value=nan)>, 'gom_Deva': <StringDtype(na_value=nan)>, 'guj_Gujr': <StringDtype(na_value=nan)>, 'hin_Deva': <StringDtype(na_value=nan)>, 'kan_Knda': <StringDtype(na_value=nan)>, 'kas_Arab': <StringDtype(na_value=nan)>, 'mai_Deva': <StringDtype(na_value=nan)>, 'mal_Mlym': <StringDtype(na_value=nan)>, 'mar_Deva': <StringDtype(na_value=nan)>, 'mni_Mtei': <StringDtype(na_value=nan)>, 'npi_Deva': <StringDtype(na_value=nan)>, 'ory_Orya': <StringDtype(na_value=nan)>, 'pan_Guru': <StringDtype(na_value=nan)>, 'san_Deva': <StringDtype(na_value=nan)>, 'sat_Olck': <StringDtype(na_value=nan)>, 'snd_Deva': <StringDtype(na_value=nan)>, 'tam_Taml': <StringDtype(na_value=nan)>, 'tel_Telu': <StringDtype(na_value=nan)>, 'urd_Arab': <StringDtype(na_value=nan)>}

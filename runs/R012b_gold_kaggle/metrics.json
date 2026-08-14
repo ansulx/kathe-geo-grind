@@ -1,0 +1,22 @@
+{
+  "run_id": "R012b_gold_kaggle",
+  "adapter": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\models\\nllb_lora_gold\\final",
+  "device": "cuda",
+  "IN22-Conv": {
+    "bleu": 4.27601639137812,
+    "chrf": 29.026148096718213,
+    "chrfpp": 29.026148096718213,
+    "geo_mean": 11.140748854549047,
+    "geo": 11.140748854549047,
+    "bleu_none": 4.029314385217064
+  },
+  "IN22-Gen": {
+    "bleu": 6.111570162590959,
+    "chrf": 28.406978453713506,
+    "chrfpp": 28.406978453713506,
+    "geo_mean": 13.176161881484294,
+    "geo": 13.176161881484294,
+    "bleu_none": 5.1717131775810525
+  },
+  "submission": "C:\\Users\\HP\\OneDrive\\Desktop\\kathe\\submissions\\submission_R012b_gold_kaggle.csv"
+}
